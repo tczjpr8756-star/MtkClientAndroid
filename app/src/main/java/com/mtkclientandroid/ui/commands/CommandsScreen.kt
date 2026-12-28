@@ -138,7 +138,7 @@ fun CommandsScreen(
                 modifier = Modifier.fillMaxSize()
             ) {
                 items(commands, key = { it.cmd }) { cmd ->
-                    CommandTile(cmd, vm.appliedFlags(cmd).isNotEmpty(), cmd.cmd in pinned, true) {
+                    CommandTile(cmd, vm.appliedFlags(cmd.cmd).isNotEmpty(), cmd.cmd in pinned, true) {
                         onOpenReview(cmd)
                     }
                 }
@@ -150,7 +150,7 @@ fun CommandsScreen(
                 modifier = Modifier.fillMaxSize()
             ) {
                 items(commands, key = { it.cmd }) { cmd ->
-                    CommandTile(cmd, vm.appliedFlags(cmd).isNotEmpty(), cmd.cmd in pinned, false) {
+                    CommandTile(cmd, vm.appliedFlags(cmd.cmd).isNotEmpty(), cmd.cmd in pinned, false) {
                         onOpenReview(cmd)
                     }
                 }
